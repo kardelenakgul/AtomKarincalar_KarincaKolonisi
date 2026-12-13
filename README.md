@@ -3,7 +3,7 @@
 ## Grup Bilgileri
 * **Grup Adı:** [Atom Karıncalar]
 * **Grup Üyeleri:**
-  1. Kardelen Hatice Akgül — 251108026 — [GitHub Depo Linki]
+  1. Kardelen Hatice Akgül — 251108026 — (https://github.com/kardelenakgul/AtomKarincalar_KarincaKolonisi)
   2. Elif Bilgin — 251108025 — [GitHub Depo Linki]
   3. Betül Çifci — 251108007 — [GitHub Depo Linki]
 
