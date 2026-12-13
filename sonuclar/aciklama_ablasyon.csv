@@ -1,0 +1,3 @@
+Sürüm,En iyi,Ortalama,En kötü,Ort. sapma (%),Optimuma varan
+Feromonlu (alpha=1),21282,21309.8,21393,0.13,1/10
+Feromonsuz (alpha=0),21292,21394.2,21513,0.53,0/10

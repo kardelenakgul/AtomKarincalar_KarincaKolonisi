@@ -1,0 +1,7 @@
+Yöntem,En iyi,Ortalama,Standart sapma,En iyi sapma (%),Ortalama sapma (%),Süre (s/koşu)
+Rastgele tur,154581,170852.7,7315.3,626.35,702.8,0.0
+En yakın komşu,25647,26694.7,660.3,20.51,25.43,0.0
+En yakın komşu + 2-opt,21703,22263.8,440.1,1.98,4.61,0.003
+Genetik algoritma (derste),22946,25371.6,1145.2,7.82,19.22,3.003
+ACO (2-opt'suz),22651,22992.2,208.0,6.43,8.04,3.002
+ACO + 2-opt (sizin algoritmanız),21282,21285.0,4.8,0.0,0.01,3.003
